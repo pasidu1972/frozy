@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Frozy | Home Made Cakes & Desserts</title>
+  <link rel="icon" type="image/x-icon" href="/img/logo.png">
+  
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Baloo 2', cursive;
+      background-color: #ffffff;
+      color: #333;
+    }
+    .hero {
+      background: linear-gradient(rgba(239,50,94,0.7), rgba(252, 138, 138,0.7)), url('https://images.unsplash.com/photo-1601972599720-b2f1a1c9d9b4');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+    .section-padding {
+      padding: 70px 0;
+    }
+    .theme-text {
+      color: #f17d98;
+      font-weight: 700;
+    }
+    footer {
+      background: #f17d98;
+      color: #fff;
+    }
+
+    /* Product Card */
+    .product-card {
+      border-radius: 20px;
+      border: none;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 15px;
+      height: 100%;
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .product-card ul {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 0;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    }
+
+    /* Center cards on small screens */
+    @media (max-width: 576px) {
+      .product-card {
+        padding: 10px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" style="background-color:#f17d98;">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+      <img src="img/logo.png" alt="Frozy Logo" style="height: 65px;">
+      Frozy
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <div class="d-flex gap-3 ms-lg-3">
+        <a href="https://wa.me/+94768410812" class="text-white fs-5"><i class="bi bi-whatsapp"></i></a>
+        <a href="https://www.tiktok.com/@cakesbyrashani?_r=1&_t=ZS-92DeE90nrDl" class="text-white fs-5"><i class="bi bi-tiktok"></i></a>
+        <a href="https://www.facebook.com/share/16pRN3DTy2/" class="text-white fs-5"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/rashani_sl?igsh=MXd5b25ka3RmcWRhZg==" class="text-white fs-5"><i class="bi bi-instagram"></i></a>
+        <a href="krsleema@email.com" class="text-white fs-5"><i class="bi bi-envelope"></i></a>
+      </div>
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold">Frozy</h1>
+    <p class="fs-5">Cute • Fresh • Home‑Made</p>
+    <p class="lead">Freshly Baked Cakes, Brownies & Cookies</p>
+    <a href="#order" class="btn btn-light btn-lg mt-3 text-danger fw-bold">Order Now</a>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section-padding">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right">
+        <h2>About Frozy</h2>
+        <p>Frozy is a home-made dessert brand offering freshly baked cakes, brownies, tub cakes, and cookies made with love and premium ingredients. Perfect for birthdays, celebrations, or sweet cravings.</p>
+      </div>
+      <div class="col-md-6" data-aos="fade-left">
+        <img src="img/icone.png" style="width: 250px;" class="img-fluid rounded" alt="About Frozy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Menu -->
+<section id="menu" class="section-padding bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 theme-text" data-aos="fade-down">Our Menu & Price List</h2>
+
+    <div class="row g-4">
+
+      <!-- Birthday Cakes -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="card product-card">
+          <img src="img/cake3.jpg" alt="Birthday Cakes">
+          <h5 class="card-title theme-text">Birthday Cakes</h5>
+          <ul>
+            <li>250g - 1,550/=</li>
+            <li>500g - 2,600/=</li>
+            <li>1kg - 4,000/=</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Tub Cakes -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card product-card">
+          <img src="img/tubcake6.jpg" alt="Tub Cakes">
+          <h5 class="card-title theme-text">Tub Cakes</h5>
+          <ul>
+            <li>Small - 180/=</li>
+            <li>Medium - 700/=</li>
+            <li>Large - 1,300/=</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Brownies -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card product-card">
+          <img src="img/brownie7.jpg" alt="Brownies">
+          <h5 class="card-title theme-text">Brownies</h5>
+          <ul>
+            <li>Small - 150/=</li>
+            <li>Medium - 650/=</li>
+            <li>Large - 1,300/=</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Lava Cakes -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card product-card">
+          <img src="img/lava.jpg" alt="Lava Cakes">
+          <h5 class="card-title theme-text">Lava Cakes</h5>
+          <ul>
+            <li>Small - 300/=</li>
+            <li>Medium - 1,000/=</li>
+            <li>Large - 1,500/=</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Cup Cakes -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card product-card">
+          <img src="img/cupcake2.jpg" alt="Cup Cakes">
+          <h5 class="card-title theme-text">Cup Cakes</h5>
+          <ul>
+            <li>Vanilla Cup Cake - 110/=</li>
+            <li>Chocolate Cup Cake - 130/=</li>
+            <li>Vanilla Cup Cake with Icing - 150/=</li>
+            <li>Chocolate Cup Cake with Icing - 170/=</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Order -->
+<section id="order" class="section-padding">
+  <div class="container text-center">
+    <h2>How to Order</h2>
+    <p>Choose your favorite dessert and contact us via WhatsApp to place your order.</p>
+    <a href="https://wa.me/+94768410812" class="btn btn-success btn-lg">Order on WhatsApp</a>
+  </div>
+</section>
+
+<!-- Reviews Section -->
+<section id="reviews" class="section-padding bg-white">
+  <div class="container">
+    <h2 class="text-center mb-5" style="color:#ef325e;">
+      What Our Customers Say 💖
+    </h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4" data-aos="fade-up">
+          <p class="mb-3">“The cake was super soft and delicious! Everyone loved it. Highly recommend Frozy 💕”</p>
+          <h6 class="fw-bold" style="color:#ef325e;">— Nethmi</h6>
+          <div>⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4" data-aos="fade-up" data-aos-delay="100">
+          <p class="mb-3">“Best brownies I’ve ever had! Fresh, rich, and perfectly sweet 😍”</p>
+          <h6 class="fw-bold" style="color:#ef325e;">— Pasindu</h6>
+          <div>⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card h-100 text-center p-4" data-aos="fade-up" data-aos-delay="200">
+          <p class="mb-3">“Cute presentation and amazing taste. Frozy is now my go-to dessert place 🍰”</p>
+          <h6 class="fw-bold" style="color:#ef325e;">— Sashika</h6>
+          <div>⭐⭐⭐⭐⭐</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section-padding bg-light">
+  <div class="container text-center">
+    <h2>Contact Us</h2>
+    <p>📞 Phone / WhatsApp:  076 841 0812</p>
+    <p>📍 Location: Frozy Products Negambo, Sri Lanka</p>
+    <p>📷 Facebook / TikTok: @frozy</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-3">
+  <p class="mb-0">© 2025 Frozy. All Rights Reserved. <br> Design by © Synap Digital Solutions </p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 900, once: true });
+</script>
+
+</body>
+</html>
